@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Dependencies
+node_modules/
+
+# Build and cache folders
+dist/
+.genkit/
+genkit-test/
+
+# OS / editor files
+.DS_Store
+*.log
